@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Rahul Sharma",
+    "amount": 1871.1,
+    "status": "PAID",
+    "date": "2026-04-20 23:03",
+    "merchant": "THE:SPICE ROUTE",
+    "category": "food",
+    "reason": "Policy OK: The expense amount of \u20b91871.1 is within the food expense limit of \u20b96,000 per claim and also below the meal limit of \u20b94,150 per meal is not exceeded as the expense is less than the limit, however, the company policy does require an itemized receipt with date and vendor name, but since it's not explicitly stated that the receipt is missing, we cannot assume it's missing, hence the expense is allowed with a note that it should be manually reviewed to confirm the receipt and business-related purpose. | Budget OK: Expense of \u20b91871.10 is within budget. Remaining: \u20b9162257.80"
+  },
+  {
+    "name": "Vikram Patel",
+    "amount": 25062.2,
+    "status": "REJECTED",
+    "date": "2026-04-20 22:43",
+    "merchant": "THE LIQUOR LOUNGE",
+    "category": "other",
+    "reason": "Policy Violation: The expense amount of \u20b925,062.2 exceeds the monthly limit of \u20b91,66,000 per employee is not applicable in this case, but it also exceeds the food limit of \u20b96,000 per claim and the \"other\" category is not defined in the policy. Since \"THE LIQUOR LOUNGE\" can be considered as a food or beverage expense, the maximum allowed limit of \u20b96,000 per claim is applicable, and the expense amount clearly exceeds this limit. | Budget OK: Expense of \u20b925062.20 is within budget. Remaining: \u20b9140937.80"
+  },
+  {
+    "name": "Rahul Sharma",
+    "amount": 23112.0,
+    "status": "REJECTED",
+    "date": "2026-04-20 22:35",
+    "merchant": "THE TAY MAHAL.HOTEL",
+    "category": "accommodation",
+    "reason": "Policy Violation: The expense amount of \u20b923,112.0 exceeds the accommodation limit of \u20b910,000 per night as stated in the company policy under \ud83c\udfe8 HOTEL EXPENSES. Although there is a higher accommodation limit of \u20b916,600 per night mentioned in the IMPORTANT POLICY LIMITS section, the initial policy statement under \ud83c\udfe8 HOTEL EXPENSES takes precedence, and the expense clearly violates this limit. | Budget OK: Expense of \u20b923112.00 is within budget. Remaining: \u20b9141016.90"
+  },
+  {
+    "name": "Rahul Sharma",
+    "amount": 1871.1,
+    "status": "PAID",
+    "date": "2026-04-20 22:32",
+    "merchant": "THE SPICE ROUTE",
+    "category": "food",
+    "reason": "Policy OK: The expense amount of \u20b91871.1 is within the food expense limit of \u20b96,000 per claim and also below the food/meal limit of \u20b94,150 per meal is not exceeded as the expense can be for multiple meals or snacks, and the category is food. However, to fully comply with the policy, an itemized receipt with date and vendor name is required, but since it's not explicitly stated that the receipt is missing, we cannot reject the claim based on this information alone. Therefore, the claim is allowed with the assumption that the required receipt is available for manual review. | Budget OK: Expense of \u20b91871.10 is within budget. Remaining: \u20b9164128.90"
+  },
+  {
+    "name": "Manika Bansal",
+    "amount": 619.5,
+    "status": "PAID",
+    "date": "2026-04-20 22:31",
+    "merchant": "Uber",
+    "category": "travel",
+    "reason": "Policy OK: The expense amount of \u20b9619.5 is within the transport limit of \u20b98,300 per trip, and the category is correctly classified as travel, which includes rideshare services like Uber. The date and vendor name are also provided, meeting the policy requirements for travel expenses. | Budget OK: Expense of \u20b9619.50 is within budget. Remaining: \u20b9165380.50"
+  }
+]

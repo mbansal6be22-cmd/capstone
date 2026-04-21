@@ -1,0 +1,40 @@
+
+services:
+  expense-claim-validator:
+    container_name: expense-claim-validator
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+
+    volumes:
+      - ./chroma_db:/app/chroma_db
+      - ./claims_data.json:/app/claims_data.json
+      - ./expenses.db:/app/expenses.db
+      - ./:/app
+
+    ports:
+      - "8000:8000"
+      - "8501:8501"
+
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY}
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      STREAMLIT_SERVER_HEADLESS: 'true'
+
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8000/ || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+    command: ["/bin/sh", "-c", "./start.sh"]
+
+    networks:
+      - expense-network
+
+networks:
+  expense-network:
+    driver: bridge
